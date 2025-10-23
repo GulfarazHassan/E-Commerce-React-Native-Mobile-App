@@ -34,11 +34,11 @@
 		<true/>
 	</dict>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string></string>
+	<string/>
 	<key>RCTNewArchEnabled</key>
 	<true/>
 	<key>UILaunchStoryboardName</key>
-	<string>LaunchScreen</string>
+	<string>BootSplash</string>
 	<key>UIRequiredDeviceCapabilities</key>
 	<array>
 		<string>arm64</string>
@@ -51,5 +51,20 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>GeneralSans-Bold.otf</string>
+		<string>GeneralSans-BoldItalic.otf</string>
+		<string>GeneralSans-Extralight.otf</string>
+		<string>GeneralSans-ExtralightItalic.otf</string>
+		<string>GeneralSans-Italic.otf</string>
+		<string>GeneralSans-Light.otf</string>
+		<string>GeneralSans-LightItalic.otf</string>
+		<string>GeneralSans-Medium.otf</string>
+		<string>GeneralSans-MediumItalic.otf</string>
+		<string>GeneralSans-Regular.otf</string>
+		<string>GeneralSans-Semibold.otf</string>
+		<string>GeneralSans-SemiboldItalic.otf</string>
+	</array>
 </dict>
 </plist>

@@ -1,0 +1,29 @@
+import {
+  ACCOUNT_SCREEN,
+  CART_SCREEN,
+  DETAILS_SCREEN,
+  FORGET_PASSWORD_SCREEN,
+  GET_START_SCREEN,
+  HOME_SCREEN,
+  LOGIN_SCREEN,
+  MAIN_SCREEN,
+  REVIEW_SCREEN,
+  SAVED_SCREEN,
+  SEARCH_SCREEN,
+  SIGNUP_SCREEN,
+} from './constants';
+
+export type RootStackParamList = {
+  [MAIN_SCREEN]: undefined;
+  [DETAILS_SCREEN]: {};
+  [HOME_SCREEN]: {};
+  [SEARCH_SCREEN]: {};
+  [SAVED_SCREEN]: {};
+  [CART_SCREEN]: {};
+  [ACCOUNT_SCREEN]: {};
+  [GET_START_SCREEN]: {};
+  [LOGIN_SCREEN]: {};
+  [SIGNUP_SCREEN]: {};
+  [FORGET_PASSWORD_SCREEN]: {};
+  [REVIEW_SCREEN]: {};
+};
